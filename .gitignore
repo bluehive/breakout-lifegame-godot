@@ -1,0 +1,21 @@
+# Godot 3/4 specific
+.import/
+export.cfg
+export_presets.cfg
+
+# Mono
+.mono/
+data_*/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Large/unnecessary for this project
+godot-docs-epub-stable/
+godot-docs-epub-stable.zip
+
+# Temporary / debug
+DEBUG_LOG.md
+new_script.gd
+Node2D.tscn

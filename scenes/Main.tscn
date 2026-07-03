@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://scripts/Playfield.gd" type="Script" id=1]
+[ext_resource path="res://scenes/Paddle.tscn" type="PackedScene" id=2]
+[ext_resource path="res://scenes/Ball.tscn" type="PackedScene" id=3]
+[ext_resource path="res://scenes/HUD.tscn" type="PackedScene" id=4]
+
+[node name="Main" type="Node2D"]
+
+[node name="Background" type="ColorRect" parent="."]
+margin_right = 960.0
+margin_bottom = 720.0
+
+[node name="Playfield" type="Node2D" parent="."]
+script = ExtResource( 1 )
+
+[node name="Paddle" parent="Playfield" instance=ExtResource( 2 )]
+position = Vector2( 480, 662.5 )
+
+[node name="Ball" parent="Playfield" instance=ExtResource( 3 )]
+position = Vector2( 480, 654.5 )
+
+[node name="HUD" parent="Playfield" instance=ExtResource( 4 )]
+
+[node name="AudioPlayers" type="Node" parent="Playfield"]
+
+[node name="HitSound" type="AudioStreamPlayer" parent="Playfield/AudioPlayers"]
+
+[node name="PaddleSound" type="AudioStreamPlayer" parent="Playfield/AudioPlayers"]
+
+[node name="WallSound" type="AudioStreamPlayer" parent="Playfield/AudioPlayers"]
